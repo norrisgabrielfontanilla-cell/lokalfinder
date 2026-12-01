@@ -146,11 +146,25 @@ that guard ever fails, someone has hardcoded a vertical again.
 
 **What this means practically:**
 - "Product data" (users, orders, sellers, GMV, retention) discussed in the
-  operating system below is **not currently instrumented or connected** —
-  there is no analytics layer, no database schema beyond raw RTDB JSON blobs
-  (`orders`, `vendors`, `menu`, `pins`), and no admin dashboard found yet.
-  Any metrics work must be treated as "not yet available" rather than
-  fabricated. Say so explicitly rather than inventing numbers.
+  operating system below is **only partly instrumented, and this environment
+  cannot read the live database**. Every order is a record under `orders`, and
+  **the admin panel already counts them** (sign in: 5 taps on the wordmark, or
+  `#admin`). The dashboard shows Total Orders, Pending Orders, **Repeat Buyers**
+  (distinct unit + phone pairs with 2+ orders, `updateAdminExtras`) and Active
+  Vendors. The Insights tab (`renderAdminRevenue`, `lfStatsFor`) shows orders
+  placed / delivered / declined / cancelled / still open, **Sales delivered**,
+  accept rate, average per order, a month picker, a last-30-days chart, a
+  per-store breakdown and a "Needs attention" list (stores with no orders,
+  paused, all refused, low accept rate). **"Platform Revenue" on the dashboard
+  always reads ₱0** (`total × SERVICE_FEE`, and `SERVICE_FEE = 0`): that is "no
+  fee charged", not "no sales". What does NOT exist: visit, funnel,
+  acquisition-source or cohort-retention analytics (`lfTrack` has no sink), and
+  any schema beyond raw RTDB JSON blobs. So a statement about real usage must
+  come from those admin screens (ask the founder for the numbers) or be
+  labelled unknown; "I cannot see the orders" is not "there are no orders".
+  Never invent numbers. (An earlier version of this bullet said there was no
+  admin dashboard; that was wrong, and it led a session to tell the founder
+  there were "no orders".)
 - Engineering changes should be made directly in `index.html` for the app,
   or `landing/src/**` for the marketing site — these are two independent
   codebases sharing one repo and one deploy pipeline.

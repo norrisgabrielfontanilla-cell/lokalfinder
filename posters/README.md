@@ -165,12 +165,12 @@ Alt text: Bright green poster, "No account. No app store." Ticks: No account nee
 
 ## Posting order and what to measure
 
-The app has **no analytics** (`CLAUDE.md`), so link taps cannot be traced to a poster inside the app. Use Instagram Insights (reach, saves, shares, profile visits, link taps) and, for sellers, the admin's applications queue.
+The app does not track visits or link taps, so Instagram Insights (reach, saves, shares, profile visits, link taps) is where you see what people do on Instagram. What happens inside the app is in the admin panel (5 taps on the wordmark, or `#admin`): the dashboard's **Total Orders** and **Repeat Buyers** (unit + phone pairs with 2+ orders), and the **Insights** tab (orders placed, delivered, sales delivered, accept rate, last-30-days chart, per store). Write those numbers down before you post and again a week later. For sellers, count the applications in the admin's applications queue. The dashboard's **Platform Revenue** always reads ₱0 because the app charges no fee; it does not mean there are no sales.
 
 * **Suggested order:** 3, then 1, then 2, then 5 over the first week or two; 4 on its own day, aimed at sellers.
 * **Hypothesis A:** real seller photos (3) earn more saves and shares per reach than product screens (1, 2). *Test:* post 3 and 1 on different days at the same hour. *Compare:* saves + shares ÷ reach, and link taps, after 48 hours. *Decide:* lead with photos if 3 wins clearly. With a small audience, treat a small gap as no difference.
 * **Hypothesis B:** poster 4 is judged by seller applications received in the next 7 days, not by reach.
-* **Not testable today:** whether poster 5 turns visitors into repeat users. Ask new customers where they heard about it.
+* **Only partly testable:** the app cannot say which poster brought an order. Compare the admin numbers before and after each post (Repeat Buyers shows whether people come back), and ask new customers where they heard about it.
 
 ## Rebuild
 
